@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071d38">
+
+<title>eiiSHS Ghana 🇬🇭 | SHS News, BECE & WASSCE Updates</title>
+
+<meta name="description" content="eiiSHS is Ghana's online community for SHS students. Get SHS news, BECE and WASSCE updates, past questions, study materials, school announcements, memes and student gist.">
+<meta name="keywords" content="eiiSHS, Ghana SHS news, Ghana SHS updates, Senior High School Ghana, BECE, WASSCE, past questions, SHS memes, student gist">
+<meta name="author" content="eiiSHS Ghana">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://asemooh.github.io/eiishs/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="eiiSHS Ghana | Don't Miss the Conversation">
+<meta property="og:description" content="Ghana's online community for SHS students. SHS news, BECE, WASSCE, study materials and trending student gist.">
+<meta property="og:url" content="https://asemooh.github.io/eiishs/">
+<meta property="og:site_name" content="eiiSHS Ghana">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="eiiSHS Ghana">
+<meta name="twitter:description" content="SHS news, BECE, WASSCE updates, past questions and student gist.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E🎓%3C/text%3E%3C/svg%3E">
+
+<style>
+:root{
+ --navy:#071d38;
+ --blue:#123e70;
+ --gold:#f7bd42;
+ --green:#13b875;
+ --light:#f3f6fb;
+ --white:#fff;
+ --muted:#66758b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,Helvetica,sans-serif;
+ background:var(--light);
+ color:#17243a;
+ line-height:1.65;
+}
+a{text-decoration:none}
+header{
+ background:var(--navy);
+ color:white;
+ position:sticky;
+ top:0;
+ z-index:10;
+ box-shadow:0 3px 15px #0002;
+}
+.nav{
+ max-width:1150px;
+ margin:auto;
+ padding:14px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:15px;
+}
+.brand{font-size:24px;font-weight:900;color:white}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:20px;align-items:center}
+nav a{color:#e8eff9;font-size:14px;font-weight:bold}
+nav a:hover{color:var(--gold)}
+.hero{
+ background:linear-gradient(135deg,#071d38,#174f87);
+ color:white;
+ text-align:center;
+ padding:85px 20px 95px;
+ position:relative;
+ overflow:hidden;
+}
+.hero:after{
+ content:"";
+ position:absolute;
+ width:280px;height:280px;
+ border:45px solid #ffffff0b;
+ border-radius:50%;
+ right:-80px;top:-100px;
+}
+.eyebrow{
+ display:inline-block;
+ background:#ffffff18;
+ padding:7px 15px;
+ border-radius:30px;
+ color:#ffe2a0;
+ font-weight:bold;
+ font-size:13px;
+ margin-bottom:20px;
+}
+.hero h1{
+ font-size:clamp(34px,6vw,58px);
+ line-height:1.15;
+ max-width:800px;
+ margin:0 auto 18px;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+ max-width:690px;
+ margin:0 auto 28px;
+ color:#d9e6f5;
+ font-size:17px;
+}
+.btn{
+ display:inline-block;
+ background:var(--green);
+ color:white;
+ padding:14px 23px;
+ border-radius:8px;
+ font-weight:800;
+ margin:5px;
+ transition:.2s;
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.gold{background:var(--gold);color:#14243b}
+section{
+ max-width:1100px;
+ margin:auto;
+ padding:65px 20px;
+}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading h2{font-size:30px;color:var(--navy)}
+.section-heading p{color:var(--muted);margin-top:8px}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:white;
+ padding:27px 23px;
+ border-radius:14px;
+ border:1px solid #e9edf4;
+ box-shadow:0 6px 22px #102c5210;
+ transition:.2s;
+}
+.card:hover{transform:translateY(-5px)}
+.card .emoji{font-size:35px;margin-bottom:12px}
+.card h3{color:var(--blue);margin-bottom:8px}
+.card p{font-size:14px;color:var(--muted)}
+.about{
+ background:white;
+ border-radius:16px;
+ padding:35px;
+ text-align:center;
+ box-shadow:0 5px 20px #102c520c;
+}
+.about p{max-width:750px;margin:12px auto;color:var(--muted)}
+.cta{
+ background:linear-gradient(135deg,#0b294d,#174f87);
+ color:white;
+ border-radius:18px;
+ padding:45px 22px;
+ text-align:center;
+}
+.cta h2{font-size:29px;margin-bottom:10px}
+.cta p{color:#d9e6f5;margin-bottom:18px}
+footer{
+ background:var(--navy);
+ color:white;
+ padding:35px 20px;
+ text-align:center;
+}
+footer .brand{margin-bottom:8px}
+footer p{font-size:13px;color:#c3d0e0}
+footer a{color:var(--gold)}
+.footer-links{margin:15px 0;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.footer-links a{font-size:13px}
+@media(max-width:650px){
+ .nav{flex-direction:column}
+ nav{gap:13px;flex-wrap:wrap;justify-content:center}
+ .hero{padding:65px 18px}
+ section{padding:45px 17px}
+ .about{padding:25px 18px}
+}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"EducationalOrganization",
+ "name":"eiiSHS Ghana",
+ "url":"https://asemooh.github.io/eiishs/",
+ "description":"Ghana's online community for Senior High School students, featuring SHS news, BECE and WASSCE updates, study materials and student gist.",
+ "sameAs":["https://t.me/eiiSHS"]
+}
+</script>
+</head>
+
+<body>
+
+<header>
+ <div class="nav">
+  <a class="brand" href="#home">🎓 eii<span>SHS</span> 🇬🇭</a>
+  <nav aria-label="Main navigation">
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#updates">What We Offer</a>
+   <a href="#join">Join Us</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+ <div class="eyebrow">🇬🇭 GHANA'S SHS COMMUNITY</div>
+ <h1>Welcome to <span>eiiSHS!</span></h1>
+ <p>
+ Your ultimate online community for Senior High School students
+ across Ghana. Stay informed, learn, connect and enjoy everything
+ happening in the SHS community.
+ </p>
+ <a class="btn" href="https://t.me/eiiSHS" target="_blank" rel="noopener">
+ JOIN OUR TELEGRAM CHANNEL →
+ </a>
+</div>
+
+<section id="updates">
+ <div class="section-heading">
+  <h2>Everything SHS in One Place</h2>
+  <p>Discover what eiiSHS brings to students across Ghana.</p>
+ </div>
+
+ <div class="cards">
+  <article class="card">
+   <div class="emoji">📚</div>
+   <h3>BECE & WASSCE</h3>
+   <p>Examination updates, important announcements and useful educational information.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">📝</div>
+   <h3>Past Questions & Study Materials</h3>
+   <p>Educational resources and study materials to support your academic journey.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">🏫</div>
+   <h3>SHS News & Updates</h3>
+   <p>School announcements, education news and happenings across Ghanaian SHSs.</p>
+  </article>
+
+  <article class="card">
+   <div class="emoji">😂</div>
+   <h3>Memes & Student Gist</h3>
+   <p>Funny school moments, trending conversations, entertainment and viral stories.</p>
+  </article>
+ </div>
+</section>
+
+<section id="about">
+ <div class="about">
+  <div class="section-heading">
+   <h2>About eiiSHS Ghana 🇬🇭</h2>
+  </div>
+  <p>
+   eiiSHS is an online community created for Senior High School
+   students across Ghana. We bring together education updates,
+   examination information, school news, study resources and
+   entertaining student content.
+  </p>
+  <p>
+   Whether you're looking for BECE and WASSCE updates, past
+   questions, SHS announcements or the latest student gist,
+   eiiSHS is here to keep you connected.
+  </p>
+ </div>
+</section>
+
+<section id="join">
+ <div class="cta">
+  <h2>Don't Miss the Conversation!</h2>
+  <p>
+   Join the eiiSHS Telegram community and stay connected
+   with what's happening in Ghanaian Senior High Schools.
+  </p>
+  <a class="btn gold" href="https://t.me/eiiSHS" target="_blank" rel="noopener">
+   JOIN eiiSHS ON TELEGRAM →
+  </a>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="brand">🎓 eii<span>SHS</span> 🇬🇭</div>
+ <p>Connecting SHS Students Across Ghana.</p>
+
+ <div class="footer-links">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#updates">Updates</a>
+  <a href="https://t.me/eiiSHS" target="_blank" rel="noopener">Telegram</a>
+ </div>
+
+ <p>© 2026 eiiSHS Ghana. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
